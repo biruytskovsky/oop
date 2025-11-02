@@ -5,7 +5,7 @@ from user import User
 
 
 if __name__ == "__main__":
-    user = User("Biba", "biba@mail.ru")
+    user = User("David", "david@mail.ru")
     logger = ConsoleLogger()
     user.add_property_changed_listener(logger)
     
@@ -15,15 +15,15 @@ if __name__ == "__main__":
     user.add_property_changing_listener(email_validator)
     
     print("--- Valid changes ---")
-    user.name = "Boba"   
-    user.email = "boba@mail.ru"         
+    user.name = "David"   
+    user.email = "David@mail.ru"         
     
     print()
     print("--- Invalid changes ---")
     user.name = -5         
     user.name = "123"    
     user.email = 150        
-    user.email = "biba@google.com"      
+    user.email = "david@google.com"      
     
     print()
     print("--- Final values ---")

@@ -19,7 +19,7 @@ if __name__ == "__main__":
 
     users = [
         User(0, "admin", "secret", "Administrator", "admin@stud.kantiana.com"),
-        User(1, "user1", "password", "Alexandra Volkova", "Alex@stud.kantiana.com", "dormitory_3")
+        User(1, "user1", "password", "David Biruykov", "david@stud.kantiana.com", "dormitory_3")
     ]
     for user in users:
         if not user_repo.get_by_id(user.id):
@@ -61,5 +61,5 @@ if __name__ == "__main__":
     user_repo.update(user)
     print("Updated user:")
     print(COLORING.format(32, user_repo.get_by_id(user.id)))
-    user.name = "Alexandra Volkova"
+    user.name = "David Biruykov"
     user_repo.update(user)
